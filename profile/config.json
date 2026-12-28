@@ -1,0 +1,255 @@
+{
+  "username": "Keerthanmedavarapu05",
+  "name": "KEERTHAN",
+  "role": "AI Engineer building agentic AI for healthcare",
+  "location": "Greater Philadelphia, USA",
+  "badges": [
+    "Claude Certified Architect",
+    "Claude Certified Developer",
+    "6 years of software"
+  ],
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": null
+  },
+  "loopSeconds": 14,
+  "about": [
+    {
+      "message": "build: agentic AI for healthcare prior authorization",
+      "date": "today"
+    },
+    {
+      "message": "certify: Claude Certified Architect and Developer",
+      "date": "2026"
+    },
+    {
+      "message": "ship: agents that cut manual effort 65% and monitoring 80%",
+      "date": "2026"
+    },
+    {
+      "message": "init: software engineer, 6 years of building",
+      "date": "2020"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython",
+      "fallback": "Py"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "siFastapi",
+      "fallback": "Fa"
+    },
+    {
+      "name": "Claude",
+      "icon": "siClaude",
+      "fallback": "Cl"
+    },
+    {
+      "name": "LangGraph",
+      "icon": "siLanggraph",
+      "fallback": "Lg"
+    },
+    {
+      "name": "MCP",
+      "icon": "siModelcontextprotocol",
+      "fallback": "Mc"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "siPostgresql",
+      "fallback": "Pg"
+    },
+    {
+      "name": "Azure",
+      "icon": "siMicrosoftazure",
+      "fallback": "Az"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker",
+      "fallback": "Dk"
+    },
+    {
+      "name": "Kubernetes",
+      "icon": "siKubernetes",
+      "fallback": "K8"
+    },
+    {
+      "name": "Redis",
+      "icon": "siRedis",
+      "fallback": "Rd"
+    },
+    {
+      "name": "Playwright",
+      "icon": "siPlaywright",
+      "fallback": "Pw"
+    },
+    {
+      "name": "Grafana",
+      "icon": "siGrafana",
+      "fallback": "Gf"
+    },
+    {
+      "name": "Prometheus",
+      "icon": "siPrometheus",
+      "fallback": "Pm"
+    },
+    {
+      "name": "LangChain",
+      "icon": "siLangchain",
+      "fallback": "Lc"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit",
+      "fallback": "Gt"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub",
+      "fallback": "Gh"
+    }
+  ],
+  "projects": [
+    {
+      "name": "agent-eval-harness",
+      "description": "Test cases, pass marks and scoring for LLM agents, run on every change.",
+      "language": "Python",
+      "tags": [
+        "evals",
+        "agents",
+        "ci"
+      ]
+    },
+    {
+      "name": "langgraph-agent-starter",
+      "description": "A multi-agent starter with human approval steps and full tracing.",
+      "language": "Python",
+      "tags": [
+        "langgraph",
+        "mcp",
+        "human-in-loop"
+      ]
+    },
+    {
+      "name": "mcp-ops-server",
+      "description": "An MCP server that gives agents safe, read-only access to operational data.",
+      "language": "Python",
+      "tags": [
+        "mcp",
+        "fastapi",
+        "rbac"
+      ]
+    },
+    {
+      "name": "rag-citation-checker",
+      "description": "A checker agent that blocks any answer with a claim it cannot trace to a source.",
+      "language": "Python",
+      "tags": [
+        "rag",
+        "guardrails",
+        "claude"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "siGithub",
+      "fallback": "Gh",
+      "url": "https://github.com/Keerthanmedavarapu05"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "siLinkedin",
+      "fallback": "in",
+      "url": "https://www.linkedin.com/in/sai-keerthan-medavarapu/"
+    },
+    {
+      "label": "Email",
+      "icon": "siGmail",
+      "fallback": "@",
+      "url": "mailto:medavarapusaikeerthan@gmail.com"
+    }
+  ],
+  "theme": "navy",
+  "workflow": [
+    [
+      "Intake",
+      "request in"
+    ],
+    [
+      "Plan",
+      "LangGraph"
+    ],
+    [
+      "Tools",
+      "MCP servers"
+    ],
+    [
+      "Verify",
+      "rules + evals"
+    ],
+    [
+      "Human review",
+      "approve / reject"
+    ],
+    [
+      "Done",
+      "audit trail"
+    ]
+  ],
+  "vitals": [
+    [
+      "65%",
+      "less manual effort"
+    ],
+    [
+      "80%",
+      "less monitoring effort"
+    ],
+    [
+      "6 yrs",
+      "building software"
+    ],
+    [
+      "2",
+      "Claude certifications"
+    ]
+  ],
+  "radar": {
+    "headline": "scanning for: manual work that should be automated",
+    "footer": "targets cleared: 65% manual effort, 80% monitoring effort",
+    "blips": [
+      "conversational",
+      "monitoring",
+      "OCR",
+      "extraction API",
+      "guardrails"
+    ]
+  },
+  "experience": {
+    "years": "6",
+    "label": "of software engineering",
+    "roles": [
+      [
+        "Genzeon",
+        "AI Engineer",
+        "agentic AI and LLM apps for healthcare"
+      ],
+      [
+        "Conflux Systems",
+        "Software Developer",
+        "machine learning, lane validation and detection"
+      ],
+      [
+        "Cognizant",
+        "Software Engineer",
+        ""
+      ]
+    ]
+  }
+}
