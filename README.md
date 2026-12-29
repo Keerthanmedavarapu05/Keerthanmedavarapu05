@@ -1,5 +1,5 @@
 <p align="center">
-<img alt="KEERTHAN, AI Engineer building agentic AI for healthcare" src="profile/page.svg" width="100%">
+<img alt="KEERTHAN, AI Engineer building agentic AI for healthcare" src="profile/page-v2.svg" width="100%">
 </p>
 
 <p align="center">
