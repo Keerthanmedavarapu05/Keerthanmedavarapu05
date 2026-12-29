@@ -7,12 +7,13 @@ const inline = (f, x, y) => fs.readFileSync(f, 'utf8').replace(/^<svg /, `<svg x
 const W = 1280, PAD = 0, GAP = 0;
 const rows = [
   { gif: `${cards}/header.gif`, h: 360 }, { svg: 'workflow' }, { svg: 'vitals' }, { gif: `${cards}/radar.gif`, h: 300 },
-  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }, { links: [1, 2, 3] }, { svg: 'footer' }
+  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }, { svg: 'projects-head' }, { proj: [1, 2] }, { proj: [3, 4] }, { svg: 'footer' }
 ];
 let y = 0, body = '', lines = '';
 for (const r of rows) {
   let h;
   if (r.gif) { h = r.h; body += `<image x="0" y="${y}" width="${W}" height="${h}" href="${b64(r.gif, 'image/gif')}"/>`; }
+  else if (r.proj) { h = 226; r.proj.forEach((n, i) => { body += inline(`${dir}/project-${n}-dark.svg`, 12 + i * 638, y + 8); }); }
   else if (r.svg) { const f = `${dir}/${r.svg}-dark.svg`; const [w, hh] = dims(f); h = hh; body += inline(f, 0, y); }
   else { h = 110; r.links.forEach((n, i) => { const f = `${dir}/link-${n}-dark.svg`; body += inline(f, 24 + i * 416, y + 10).replace('width="410" height="90"', 'width="400" height="88"'); }); }
   y += h;

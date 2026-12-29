@@ -370,7 +370,7 @@ async function cardProjectsHead(th) {
   const c = new Card('projects-head', 1280, 84, th, 'Projects');
   const P = c.p;
   c.text(24, 50, '$ ls projects/', { size: 24, weight: 700 });
-  c.text(1256, 50, 'select a card to open the repo', { size: 15, fill: P.text2, anchor: 'end' });
+  c.text(1256, 50, 'four public repos, each with tests', { size: 15, fill: P.text2, anchor: 'end' });
   [0, 1, 2, 3, 4].forEach((i) => c.sq(330 + i * 18, 34, 12, P.sq[i], 's ' + c.d(0.2 + i * 0.15), 3));
   return c.finish();
 }
@@ -378,6 +378,7 @@ async function cardProject(th, i) {
   const pr = cfg.projects[i];
   const c = new Card('project-' + (i + 1), 630, 210, th, `${pr.name}: ${pr.description}`);
   const P = c.p;
+  c.shell = () => `<rect x="1" y="1" width="628" height="208" rx="14" fill="${P.sq[0]}" stroke="${P.sq[3]}" stroke-opacity=".55" stroke-width="1.5"/>`;
   c.text(24, 46, pr.name, { size: 24, weight: 700, fill: P.sq[3], cls: 'tx ' + c.d(0.2 + i * 0.1) });
   wrap(pr.description, 50).slice(0, 3).forEach((ln, k) => c.text(24, 84 + k * 26, ln, { size: 17, cls: 'tx ' + c.d(0.4 + i * 0.1 + k * 0.15) }));
   c.sq(24, 150, 14, P.sq[3], 's ' + c.d(0.9 + i * 0.1), 3);
@@ -510,8 +511,10 @@ const LAYOUT_OLD = [
 const LAYOUT = cfg.theme === 'navy' ? LAYOUT_NAVY : LAYOUT_OLD;
 const WIDTH = { full: '100%', gif: '100%', pair: '49%', trio: '32%' };
 function readme() {
-  const l = cfg.links.map((x) => `<a href="${esc(x.url)}">${esc(x.label)}</a>`).join(' &nbsp;·&nbsp; ');
-  return `<p align="center">\n<img alt="${esc(cfg.name)}, ${esc(cfg.role)}" src="profile/page.svg" width="100%">\n</p>\n\n<p align="center">${l}</p>\n`;
+  const base = `https://github.com/${cfg.username}`;
+  const proj = [0, 1, 2, 3].map((i) => `<a href="${base}/${cfg.projects[i].name}"><img alt="${esc(cfg.projects[i].name)}" src="profile/projects/project-${i + 1}.svg" width="49%"></a>`);
+  const btn = cfg.links.map((x, i) => `<a href="${esc(x.url)}"><img alt="${esc(x.label)}" src="profile/links/link-${i + 1}.svg" width="32%"></a>`).join('\n');
+  return `<p align="center">\n<img alt="${esc(cfg.name)}, ${esc(cfg.role)}" src="profile/page.svg" width="100%">\n</p>\n\n<p align="center">\n${proj[0]}\n${proj[1]}\n<br>\n${proj[2]}\n${proj[3]}\n</p>\n\n<p align="center">\n${btn}\n</p>\n`;
 }
 function preview() {
   const col = (th) => {
@@ -535,7 +538,7 @@ const photo = cfg.theme === 'navy' ? null : await photoGrid();
 let total = 0;
 for (const th of ['light', 'dark']) {
   const sizes = await Promise.all([
-    ...(cfg.theme === 'navy' ? [cardWorkflow(th), cardVitals(th)] : [cardHeader(th, photo)]), cardAbout(th), cardStack(th), ...(cfg.theme === 'navy' ? [cardExperience(th)] : [cardStats(th), cardLanguages(th)]), ...(cfg.theme === 'navy' ? [] : [cardStreak(th)]), ...(cfg.theme === 'navy' ? [] : [cardProjectsHead(th), ...[0, 1, 2, 3].map((i) => cardProject(th, i))]), ...cfg.links.map((_, i) => cardLink(th, i)), cardFooter(th)
+    ...(cfg.theme === 'navy' ? [cardWorkflow(th), cardVitals(th)] : [cardHeader(th, photo)]), cardAbout(th), cardStack(th), ...(cfg.theme === 'navy' ? [cardExperience(th)] : [cardStats(th), cardLanguages(th)]), ...(cfg.theme === 'navy' ? [] : [cardStreak(th)]), cardProjectsHead(th), ...[0, 1, 2, 3].map((i) => cardProject(th, i)), ...cfg.links.map((_, i) => cardLink(th, i)), cardFooter(th)
   ]);
   total += sizes.reduce((a, b) => a + b, 0);
 }

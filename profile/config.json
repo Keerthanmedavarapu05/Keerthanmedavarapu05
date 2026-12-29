@@ -116,7 +116,7 @@
   "projects": [
     {
       "name": "agent-eval-harness",
-      "description": "Test cases, pass marks and scoring for LLM agents, run on every change.",
+      "description": "Test cases, scorers and a pass mark for LLM agents, run on every change.",
       "language": "Python",
       "tags": [
         "evals",
@@ -126,12 +126,12 @@
     },
     {
       "name": "langgraph-agent-starter",
-      "description": "A multi-agent starter with human approval steps and full tracing.",
+      "description": "A multi-step LangGraph agent with a human approval gate and a full trace.",
       "language": "Python",
       "tags": [
         "langgraph",
-        "mcp",
-        "human-in-loop"
+        "human-in-loop",
+        "tracing"
       ]
     },
     {
@@ -140,8 +140,8 @@
       "language": "Python",
       "tags": [
         "mcp",
-        "fastapi",
-        "rbac"
+        "sqlite",
+        "read-only"
       ]
     },
     {
@@ -151,7 +151,7 @@
       "tags": [
         "rag",
         "guardrails",
-        "claude"
+        "citations"
       ]
     }
   ],
@@ -172,7 +172,7 @@
       "label": "Email",
       "icon": "siGmail",
       "fallback": "@",
-      "url": "mailto:medavarapusaikeerthan@gmail.com"
+      "url": "https://mail.google.com/mail/?view=cm&to=medavarapusaikeerthan@gmail.com"
     }
   ],
   "theme": "navy",
