@@ -370,7 +370,7 @@ async function cardProjectsHead(th) {
   const c = new Card('projects-head', 1280, 84, th, 'Projects');
   const P = c.p;
   c.text(24, 50, '$ ls projects/', { size: 24, weight: 700 });
-  c.text(1256, 50, 'four public repos, each with tests', { size: 15, fill: P.text2, anchor: 'end' });
+  c.text(1256, 50, 'select a card to open the repo', { size: 15, fill: P.text2, anchor: 'end' });
   [0, 1, 2, 3, 4].forEach((i) => c.sq(330 + i * 18, 34, 12, P.sq[i], 's ' + c.d(0.2 + i * 0.15), 3));
   return c.finish();
 }

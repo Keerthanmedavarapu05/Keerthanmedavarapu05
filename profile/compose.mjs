@@ -7,7 +7,7 @@ const inline = (f, x, y) => fs.readFileSync(f, 'utf8').replace(/^<svg /, `<svg x
 const W = 1280, PAD = 0, GAP = 0;
 const rows = [
   { gif: `${cards}/header.gif`, h: 360 }, { svg: 'workflow' }, { svg: 'vitals' }, { gif: `${cards}/radar.gif`, h: 300 },
-  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }, { svg: 'projects-head' }, { proj: [1, 2] }, { proj: [3, 4] }, { svg: 'footer' }
+  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }, { svg: 'projects-head' }
 ];
 let y = 0, body = '', lines = '';
 for (const r of rows) {
