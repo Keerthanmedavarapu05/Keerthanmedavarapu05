@@ -512,9 +512,8 @@ const LAYOUT = cfg.theme === 'navy' ? LAYOUT_NAVY : LAYOUT_OLD;
 const WIDTH = { full: '100%', gif: '100%', pair: '49%', trio: '32%' };
 function readme() {
   const base = `https://github.com/${cfg.username}`;
-  const proj = [0, 1, 2, 3].map((i) => `<a href="${base}/${cfg.projects[i].name}"><img alt="${esc(cfg.projects[i].name)}" src="profile/projects/work-${i + 1}.svg" width="49%"></a>`);
   const btn = cfg.links.map((x, i) => `<a href="${esc(x.url)}"><img alt="${esc(x.label)}" src="profile/links/link-${i + 1}.svg" width="32%"></a>`).join('\n');
-  return `<p align="center">\n<img alt="${esc(cfg.name)}, ${esc(cfg.role)}" src="profile/page-v2.svg" width="100%">\n</p>\n\n<p align="center">\n${proj[0]}\n${proj[1]}\n<br>\n${proj[2]}\n${proj[3]}\n</p>\n\n<p align="center">\n${btn}\n</p>\n`;
+  return `<p align="center">\n<img alt="${esc(cfg.name)}, ${esc(cfg.role)}" src="profile/page-v3.svg" width="100%">\n</p>\n\n<p align="center">\n${btn}\n</p>\n`;
 }
 function preview() {
   const col = (th) => {

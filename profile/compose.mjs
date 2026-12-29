@@ -1,4 +1,4 @@
-// Builds profile/page-v2.svg: the whole profile as ONE image (flat cards + header/radar GIFs nested, one border, thin dividers).
+// Builds profile/page-v3.svg: the whole profile as ONE image (flat cards + header/radar GIFs nested, one border, thin dividers).
 import fs from 'node:fs'; import path from 'node:path';
 const dir = process.env.FLAT_DIR || '/tmp/flat', cards = 'profile/cards';
 const b64 = (f, mime) => `data:${mime};base64,${fs.readFileSync(f).toString('base64')}`;
@@ -7,7 +7,7 @@ const inline = (f, x, y) => fs.readFileSync(f, 'utf8').replace(/^<svg /, `<svg x
 const W = 1280, PAD = 0, GAP = 0;
 const rows = [
   { gif: `${cards}/header.gif`, h: 360 }, { svg: 'workflow' }, { svg: 'vitals' }, { gif: `${cards}/radar.gif`, h: 300 },
-  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }, { svg: 'projects-head' }
+  { svg: 'stack' }, { svg: 'about' }, { svg: 'experience' }
 ];
 let y = 0, body = '', lines = '';
 for (const r of rows) {
@@ -21,5 +21,5 @@ for (const r of rows) {
 }
 const H = y;
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Sai Keerthan Medavarapu, AI engineer: profile"><title>Sai Keerthan Medavarapu, AI engineer</title><defs><clipPath id="c"><rect width="${W}" height="${H}" rx="18"/></clipPath></defs><g clip-path="url(#c)"><rect width="${W}" height="${H}" fill="#0F1A2B"/>${body}${lines}</g><rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="18" fill="none" stroke="#1E3A4F"/></svg>`;
-fs.writeFileSync('profile/page-v2.svg', svg);
-console.log('page.svg', Math.round(svg.length / 1024) + ' KB', W + 'x' + H);
+fs.writeFileSync('profile/page-v3.svg', svg);
+console.log('page-v3.svg', Math.round(svg.length / 1024) + ' KB', W + 'x' + H);

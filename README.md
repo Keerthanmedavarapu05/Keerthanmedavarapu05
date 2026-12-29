@@ -1,13 +1,5 @@
 <p align="center">
-<img alt="KEERTHAN, AI Engineer building agentic AI for healthcare" src="profile/page-v2.svg" width="100%">
-</p>
-
-<p align="center">
-<a href="https://github.com/Keerthanmedavarapu05/ops-data-agent"><img alt="ops-data-agent" src="profile/projects/work-1.svg" width="49%"></a>
-<a href="https://github.com/Keerthanmedavarapu05/sla-alert-monitor"><img alt="sla-alert-monitor" src="profile/projects/work-2.svg" width="49%"></a>
-<br>
-<a href="https://github.com/Keerthanmedavarapu05/incident-extraction-api"><img alt="incident-extraction-api" src="profile/projects/work-3.svg" width="49%"></a>
-<a href="https://github.com/Keerthanmedavarapu05/letter-generation-agents"><img alt="letter-generation-agents" src="profile/projects/work-4.svg" width="49%"></a>
+<img alt="Sai Keerthan Medavarapu, AI Engineer" src="profile/page-v3.svg" width="100%">
 </p>
 
 <p align="center">
