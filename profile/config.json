@@ -115,43 +115,43 @@
   ],
   "projects": [
     {
-      "name": "agent-eval-harness",
-      "description": "Test cases, scorers and a pass mark for LLM agents, run on every change.",
+      "name": "ops-data-agent",
+      "description": "A conversational agent over operational data with a custom agentic loop and network-based access control.",
       "language": "Python",
       "tags": [
-        "evals",
         "agents",
-        "ci"
+        "rbac",
+        "tool-use"
       ]
     },
     {
-      "name": "langgraph-agent-starter",
-      "description": "A multi-step LangGraph agent with a human approval gate and a full trace.",
+      "name": "sla-alert-monitor",
+      "description": "Hourly SLA health rules over operational data that email only when something changes.",
+      "language": "Python",
+      "tags": [
+        "alerting",
+        "sql",
+        "scheduler"
+      ]
+    },
+    {
+      "name": "incident-extraction-api",
+      "description": "A FastAPI service that turns incident descriptions into validated, structured fields.",
+      "language": "Python",
+      "tags": [
+        "fastapi",
+        "llm",
+        "pydantic"
+      ]
+    },
+    {
+      "name": "letter-generation-agents",
+      "description": "A LangGraph supervisor with specialist agents that draft and review decision letters.",
       "language": "Python",
       "tags": [
         "langgraph",
-        "human-in-loop",
-        "tracing"
-      ]
-    },
-    {
-      "name": "mcp-ops-server",
-      "description": "An MCP server that gives agents safe, read-only access to operational data.",
-      "language": "Python",
-      "tags": [
-        "mcp",
-        "sqlite",
-        "read-only"
-      ]
-    },
-    {
-      "name": "rag-citation-checker",
-      "description": "A checker agent that blocks any answer with a claim it cannot trace to a source.",
-      "language": "Python",
-      "tags": [
-        "rag",
-        "guardrails",
-        "citations"
+        "multi-agent",
+        "review"
       ]
     }
   ],

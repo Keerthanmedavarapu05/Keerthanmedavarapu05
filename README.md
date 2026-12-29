@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/Keerthanmedavarapu05/agent-eval-harness"><img alt="agent-eval-harness" src="profile/projects/project-1.svg" width="49%"></a>
-<a href="https://github.com/Keerthanmedavarapu05/langgraph-agent-starter"><img alt="langgraph-agent-starter" src="profile/projects/project-2.svg" width="49%"></a>
+<a href="https://github.com/Keerthanmedavarapu05/ops-data-agent"><img alt="ops-data-agent" src="profile/projects/work-1.svg" width="49%"></a>
+<a href="https://github.com/Keerthanmedavarapu05/sla-alert-monitor"><img alt="sla-alert-monitor" src="profile/projects/work-2.svg" width="49%"></a>
 <br>
-<a href="https://github.com/Keerthanmedavarapu05/mcp-ops-server"><img alt="mcp-ops-server" src="profile/projects/project-3.svg" width="49%"></a>
-<a href="https://github.com/Keerthanmedavarapu05/rag-citation-checker"><img alt="rag-citation-checker" src="profile/projects/project-4.svg" width="49%"></a>
+<a href="https://github.com/Keerthanmedavarapu05/incident-extraction-api"><img alt="incident-extraction-api" src="profile/projects/work-3.svg" width="49%"></a>
+<a href="https://github.com/Keerthanmedavarapu05/letter-generation-agents"><img alt="letter-generation-agents" src="profile/projects/work-4.svg" width="49%"></a>
 </p>
 
 <p align="center">
